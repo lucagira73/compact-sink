@@ -1,0 +1,5 @@
+# compact-sink (lucagira73): Work in progress — mostly for my own workflow.
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
